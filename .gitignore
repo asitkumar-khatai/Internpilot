@@ -1,0 +1,57 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.test-tmp/
+
+# Testing & Reports
+playwright-report/
+test-results/
+.coverage
+htmlcov/
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Debugging
+*.log
+
+# Temporary & Scratch
+temp/
+tmp/
+scratch/
+node_modules/
+
+# User Uploaded Documents
+data/resumes/*
+!data/resumes/.gitkeep
+
+# SQLite Databases & Storage
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db.bak
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
